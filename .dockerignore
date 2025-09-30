@@ -1,0 +1,34 @@
+# Node
+node_modules
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Build
+dist
+coverage
+*.tsbuildinfo
+
+# Ambiente local
+.env
+.env.*.local
+
+# Configs de ferramentas que não precisam no container
+.husky
+.vscode
+.idea
+.eslintrc*
+.biome.json
+.prettier*
+.lintstagedrc*
+.commitlintrc*
+*.md
+
+# Git
+.git
+.gitignore
+
+# Docker dentro do Docker
+docker-compose.yml
+Dockerfile
+
